@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= category %></title>
+</head>
+
+<body>
+    <%- include('./partials/nav') %>
+        <h1><%= category %></h1>
+
+        <% menuItems.forEach((item) =>{ %>
+            <P><b>Name: </b><%= item.name %></P>
+            <P><b>Price: </b><%= item.price %></P>
+            <P><b>Rating: </b><%= item.rating %></P>
+            <P><b>Details: </b><%= item.details %></P> <br>
+        <% }) %>
+
+
+
+
+</body>
+
+</html>
